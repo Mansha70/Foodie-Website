@@ -1,0 +1,21 @@
+[
+    {
+        "id":1,
+        "name":"Double Beef Burger",
+        "price":"$200",
+        "image":"images/burger.png"
+    },
+    {
+        "id":2,
+        "name":"Veggie Pizza",
+        "price":"$10.99",
+        "image":"images/pizza.png"
+    },
+    {
+        "id":3,
+        "name":"Fried Chicken",
+        "price":"$13.45",
+        "image":"images/fried-chicken.png"
+    }
+     
+]
